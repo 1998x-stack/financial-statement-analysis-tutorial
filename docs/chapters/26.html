@@ -115,7 +115,7 @@
 </section>
 <section id="calculator" aria-labelledby="calculator-title">
 <h2 id="calculator-title">AI 输出核对工作台</h2>
-<p>把 AI 引用的数字与年报原文的数字放在一起，算一次差异率。默认演示：AI 引用 58.3 亿元、原文 54.6 亿元，差异率约 6.78%，超过 1% 即应视为未核对。</p>
+<p>把 AI 引用的数字与年报原文的数字放在一起，算一次差异率。默认值是一组<strong>教学示意</strong>数字（不对应任何真实公司或报告）：AI 引用 58.3 亿元、原文 54.6 亿元，差异率约 6.78%，超过 1% 即应视为未核对。</p>
 <div class="lab" data-calculator="aicheck">
 <h3>核对一个数字</h3>
 <p>两个输入需为同一指标、同一期间、同一单位。</p>
@@ -137,7 +137,7 @@
 <div class="step"><b>5</b><p>异常检测限行业内比较，异常名单一律人工复核，不作交易信号。</p></div>
 </div>
 <details class="exercise"><summary>自测一：AI 生成的报告语言流畅、结构完整，能否直接使用？</summary><p>不能。流畅与完整不是正确性的证据。需要把每个数字回到原文核对，删除无法溯源的句子，能核对的才能进入结论。</p></details>
-<details class="exercise"><summary>自测二：异常检测模型把某公司标为“行业内最异常”，断定它造假吗？</summary><p>不能。异常只说明它与同业不同，成因可能是业务模式、会计政策差异或真实的新情况；是否构成造假需监管或司法程序认定。模型的作用是确定尽调优先级。</p></details>
+<details class="exercise"><summary>自测二：异常检测模型把一家公司标为“行业内最异常”，能断定它造假吗？</summary><p>不能。异常只说明它与同业不同，成因可能是业务模式、会计政策差异或真实的新情况；是否构成造假需监管或司法程序认定。模型的作用是确定尽调优先级。</p></details>
 <p><strong>结论：</strong>AI 的价值在于把信息处理的速度提上去，而不是把判断外包出去。把模型放在“提取—核对—判断”的流程里，它才是工具；去掉核对环节，它只是更快地产生不可靠的结论。</p>
 </section>
 <section class="sources" id="references" aria-labelledby="references-title">
