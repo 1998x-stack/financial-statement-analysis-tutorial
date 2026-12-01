@@ -121,7 +121,7 @@
 </div>
 <p>原始阈值：Z &gt; 2.99 为安全区，1.81–2.99 为灰色区，Z &lt; 1.81 为危险区。这三个界限来自原论文的样本与行业口径，直接套到不同市场或行业会有偏差；Altman 后来也提出了针对非上市企业与非制造业的变体（如去掉 X₅ 的版本），使用时要声明用的是哪一版及其适用对象。</p>
 <figure>
-<img src="../assets/figures/27-zscore-trend.svg" alt="教学示意折线图：某公司 Z 值自 3.4 连续五年下降到 1.3，依次穿过 2.99 与 1.81 两条阈值线" width="840" height="300" loading="lazy">
+<img src="../assets/figures/27-zscore-trend.svg" alt="教学示意折线图：一家虚构公司的 Z 值自 3.4 连续五年下降到 1.3，依次穿过 2.99 与 1.81 两条阈值线" width="840" height="300" loading="lazy">
 <figcaption>图 2：Z 值最好结合趋势看。若只看第 4 年，Z = 1.85 刚跌入灰色区；把五年连起来看，方向是持续恶化。图为教学示意，不对应任何真实公司。</figcaption>
 </figure>
 </section>
@@ -163,7 +163,7 @@
 </div>
 <div class="lab-output" data-result aria-live="polite">默认勾选可手工加总；启用脚本后将显示分数。</div>
 </div>
-<p>得分本身不是结论：同样是 7 分，一家靠毛利率提升、一家靠降杠杆，含意并不相同；把它当作需要继续追问的起点。</p>
+<p>得分本身不是结论：同样是 7 分，设想两家公司（教学示意），一家靠毛利率提升得分、一家靠降杠杆得分，含意并不相同；把它当作需要继续追问的起点。</p>
 </section>
 <section id="checklist" aria-labelledby="checklist-title">
 <h2 id="checklist-title">核查清单与自测</h2>
@@ -182,6 +182,13 @@
 <h2 id="references-title">依据与边界</h2>
 <p>本页所有数值与图例均为<strong>教学示意</strong>，不指向任何真实公司，也不构成投资建议。三个模型均属学术研究提出的分析工具，<strong>不是会计准则或监管要求</strong>；阈值与系数来自各自原论文的样本，跨市场套用存在偏差。</p>
 <p>本页不给出任何复现的“超额收益”或“胜率”数字，因为这类结果对样本、时期与构造方式高度敏感，且不同复现结论并不一致；需要引用时，应直接回到原论文及后续文献并声明口径。</p>
+<p>本页的阈值与系数可回溯到各自原论文，引用时请直接核对原文而非本页概述：</p>
+<ol>
+<li>Piotroski, J. D. (2000). Value Investing: The Use of Historical Financial Statement Information to Separate Winners from Losers. <em>Journal of Accounting Research</em>, 38, 1–41.（F-Score 九项指标的来源）</li>
+<li>Beneish, M. D. (1999). The Detection of Earnings Manipulation. <em>Financial Analysts Journal</em>, 55(5), 24–36.（M-Score 八变量与 -2.22 阈值的来源）</li>
+<li>Altman, E. I. (1968). Financial Ratios, Discriminant Analysis and the Prediction of Corporate Bankruptcy. <em>Journal of Finance</em>, 23(4), 589–609.（Z-Score 系数与 2.99／1.81 阈值的来源）</li>
+</ol>
+<p>官方与机构说明：</p>
 <ol>
 <li><a href="https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques" target="_blank" rel="noopener noreferrer">CFA Institute · Financial Analysis Techniques（财务分析与多指标筛查）</a></li>
 <li><a href="https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements" target="_blank" rel="noopener noreferrer">SEC · Beginners' Guide to Financial Statements（报表与附注口径）</a></li>
